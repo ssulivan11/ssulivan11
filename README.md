@@ -1,3 +1,1 @@
-# Scott Sullivan
-
-Software engineer — [scottsullivan.dev](https://scottsullivan.dev)
+[scottsullivan.dev](https://scottsullivan.dev)
